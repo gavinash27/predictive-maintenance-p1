@@ -1,0 +1,5 @@
+{
+    "model": "Random Forest",
+    "threshold": 0.35,
+    "selection_metric": "F2 Score"
+}
