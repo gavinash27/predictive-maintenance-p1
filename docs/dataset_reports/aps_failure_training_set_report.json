@@ -1,0 +1,1220 @@
+{
+    "dataset_name": "aps_failure_training_set.csv",
+    "rows": 60000,
+    "columns": 171,
+    "missing_values_total": 850015,
+    "duplicate_rows": 0,
+    "numeric_columns": [
+        "aa_000",
+        "ab_000",
+        "ac_000",
+        "ad_000",
+        "ae_000",
+        "af_000",
+        "ag_000",
+        "ag_001",
+        "ag_002",
+        "ag_003",
+        "ag_004",
+        "ag_005",
+        "ag_006",
+        "ag_007",
+        "ag_008",
+        "ag_009",
+        "ah_000",
+        "ai_000",
+        "aj_000",
+        "ak_000",
+        "al_000",
+        "am_0",
+        "an_000",
+        "ao_000",
+        "ap_000",
+        "aq_000",
+        "ar_000",
+        "as_000",
+        "at_000",
+        "au_000",
+        "av_000",
+        "ax_000",
+        "ay_000",
+        "ay_001",
+        "ay_002",
+        "ay_003",
+        "ay_004",
+        "ay_005",
+        "ay_006",
+        "ay_007",
+        "ay_008",
+        "ay_009",
+        "az_000",
+        "az_001",
+        "az_002",
+        "az_003",
+        "az_004",
+        "az_005",
+        "az_006",
+        "az_007",
+        "az_008",
+        "az_009",
+        "ba_000",
+        "ba_001",
+        "ba_002",
+        "ba_003",
+        "ba_004",
+        "ba_005",
+        "ba_006",
+        "ba_007",
+        "ba_008",
+        "ba_009",
+        "bb_000",
+        "bc_000",
+        "bd_000",
+        "be_000",
+        "bf_000",
+        "bg_000",
+        "bh_000",
+        "bi_000",
+        "bj_000",
+        "bk_000",
+        "bl_000",
+        "bm_000",
+        "bn_000",
+        "bo_000",
+        "bp_000",
+        "bq_000",
+        "br_000",
+        "bs_000",
+        "bt_000",
+        "bu_000",
+        "bv_000",
+        "bx_000",
+        "by_000",
+        "bz_000",
+        "ca_000",
+        "cb_000",
+        "cc_000",
+        "cd_000",
+        "ce_000",
+        "cf_000",
+        "cg_000",
+        "ch_000",
+        "ci_000",
+        "cj_000",
+        "ck_000",
+        "cl_000",
+        "cm_000",
+        "cn_000",
+        "cn_001",
+        "cn_002",
+        "cn_003",
+        "cn_004",
+        "cn_005",
+        "cn_006",
+        "cn_007",
+        "cn_008",
+        "cn_009",
+        "co_000",
+        "cp_000",
+        "cq_000",
+        "cr_000",
+        "cs_000",
+        "cs_001",
+        "cs_002",
+        "cs_003",
+        "cs_004",
+        "cs_005",
+        "cs_006",
+        "cs_007",
+        "cs_008",
+        "cs_009",
+        "ct_000",
+        "cu_000",
+        "cv_000",
+        "cx_000",
+        "cy_000",
+        "cz_000",
+        "da_000",
+        "db_000",
+        "dc_000",
+        "dd_000",
+        "de_000",
+        "df_000",
+        "dg_000",
+        "dh_000",
+        "di_000",
+        "dj_000",
+        "dk_000",
+        "dl_000",
+        "dm_000",
+        "dn_000",
+        "do_000",
+        "dp_000",
+        "dq_000",
+        "dr_000",
+        "ds_000",
+        "dt_000",
+        "du_000",
+        "dv_000",
+        "dx_000",
+        "dy_000",
+        "dz_000",
+        "ea_000",
+        "eb_000",
+        "ec_00",
+        "ed_000",
+        "ee_000",
+        "ee_001",
+        "ee_002",
+        "ee_003",
+        "ee_004",
+        "ee_005",
+        "ee_006",
+        "ee_007",
+        "ee_008",
+        "ee_009",
+        "ef_000",
+        "eg_000"
+    ],
+    "categorical_columns": [
+        "class"
+    ],
+    "binary_columns": [
+        "class",
+        "ch_000"
+    ],
+    "possible_failure_targets": [
+        "class"
+    ],
+    "possible_rul_targets": [],
+    "possible_id_columns": [],
+    "possible_time_columns": [],
+    "column_details": {
+        "class": {
+            "data_type": "str",
+            "unique_values": 2,
+            "missing_values": 0,
+            "missing_percentage": 0.0
+        },
+        "aa_000": {
+            "data_type": "int64",
+            "unique_values": 22095,
+            "missing_values": 0,
+            "missing_percentage": 0.0
+        },
+        "ab_000": {
+            "data_type": "float64",
+            "unique_values": 29,
+            "missing_values": 46329,
+            "missing_percentage": 77.22
+        },
+        "ac_000": {
+            "data_type": "float64",
+            "unique_values": 2061,
+            "missing_values": 3335,
+            "missing_percentage": 5.56
+        },
+        "ad_000": {
+            "data_type": "float64",
+            "unique_values": 1886,
+            "missing_values": 14861,
+            "missing_percentage": 24.77
+        },
+        "ae_000": {
+            "data_type": "float64",
+            "unique_values": 333,
+            "missing_values": 2500,
+            "missing_percentage": 4.17
+        },
+        "af_000": {
+            "data_type": "float64",
+            "unique_values": 418,
+            "missing_values": 2500,
+            "missing_percentage": 4.17
+        },
+        "ag_000": {
+            "data_type": "float64",
+            "unique_values": 154,
+            "missing_values": 671,
+            "missing_percentage": 1.12
+        },
+        "ag_001": {
+            "data_type": "float64",
+            "unique_values": 617,
+            "missing_values": 671,
+            "missing_percentage": 1.12
+        },
+        "ag_002": {
+            "data_type": "float64",
+            "unique_values": 2422,
+            "missing_values": 671,
+            "missing_percentage": 1.12
+        },
+        "ag_003": {
+            "data_type": "float64",
+            "unique_values": 7879,
+            "missing_values": 671,
+            "missing_percentage": 1.12
+        },
+        "ag_004": {
+            "data_type": "float64",
+            "unique_values": 23071,
+            "missing_values": 671,
+            "missing_percentage": 1.12
+        },
+        "ag_005": {
+            "data_type": "float64",
+            "unique_values": 40797,
+            "missing_values": 671,
+            "missing_percentage": 1.12
+        },
+        "ag_006": {
+            "data_type": "float64",
+            "unique_values": 40615,
+            "missing_values": 671,
+            "missing_percentage": 1.12
+        },
+        "ag_007": {
+            "data_type": "float64",
+            "unique_values": 32125,
+            "missing_values": 671,
+            "missing_percentage": 1.12
+        },
+        "ag_008": {
+            "data_type": "float64",
+            "unique_values": 18932,
+            "missing_values": 671,
+            "missing_percentage": 1.12
+        },
+        "ag_009": {
+            "data_type": "float64",
+            "unique_values": 5355,
+            "missing_values": 671,
+            "missing_percentage": 1.12
+        },
+        "ah_000": {
+            "data_type": "float64",
+            "unique_values": 43571,
+            "missing_values": 645,
+            "missing_percentage": 1.08
+        },
+        "ai_000": {
+            "data_type": "float64",
+            "unique_values": 4055,
+            "missing_values": 629,
+            "missing_percentage": 1.05
+        },
+        "aj_000": {
+            "data_type": "float64",
+            "unique_values": 894,
+            "missing_values": 629,
+            "missing_percentage": 1.05
+        },
+        "ak_000": {
+            "data_type": "float64",
+            "unique_values": 159,
+            "missing_values": 4400,
+            "missing_percentage": 7.33
+        },
+        "al_000": {
+            "data_type": "float64",
+            "unique_values": 9017,
+            "missing_values": 642,
+            "missing_percentage": 1.07
+        },
+        "am_0": {
+            "data_type": "float64",
+            "unique_values": 10582,
+            "missing_values": 629,
+            "missing_percentage": 1.05
+        },
+        "an_000": {
+            "data_type": "float64",
+            "unique_values": 48204,
+            "missing_values": 642,
+            "missing_percentage": 1.07
+        },
+        "ao_000": {
+            "data_type": "float64",
+            "unique_values": 47723,
+            "missing_values": 589,
+            "missing_percentage": 0.98
+        },
+        "ap_000": {
+            "data_type": "float64",
+            "unique_values": 44672,
+            "missing_values": 642,
+            "missing_percentage": 1.07
+        },
+        "aq_000": {
+            "data_type": "float64",
+            "unique_values": 34921,
+            "missing_values": 589,
+            "missing_percentage": 0.98
+        },
+        "ar_000": {
+            "data_type": "float64",
+            "unique_values": 68,
+            "missing_values": 2723,
+            "missing_percentage": 4.54
+        },
+        "as_000": {
+            "data_type": "float64",
+            "unique_values": 21,
+            "missing_values": 629,
+            "missing_percentage": 1.05
+        },
+        "at_000": {
+            "data_type": "float64",
+            "unique_values": 3511,
+            "missing_values": 629,
+            "missing_percentage": 1.05
+        },
+        "au_000": {
+            "data_type": "float64",
+            "unique_values": 56,
+            "missing_values": 629,
+            "missing_percentage": 1.05
+        },
+        "av_000": {
+            "data_type": "float64",
+            "unique_values": 3860,
+            "missing_values": 2500,
+            "missing_percentage": 4.17
+        },
+        "ax_000": {
+            "data_type": "float64",
+            "unique_values": 2215,
+            "missing_values": 2501,
+            "missing_percentage": 4.17
+        },
+        "ay_000": {
+            "data_type": "float64",
+            "unique_values": 466,
+            "missing_values": 671,
+            "missing_percentage": 1.12
+        },
+        "ay_001": {
+            "data_type": "float64",
+            "unique_values": 919,
+            "missing_values": 671,
+            "missing_percentage": 1.12
+        },
+        "ay_002": {
+            "data_type": "float64",
+            "unique_values": 986,
+            "missing_values": 671,
+            "missing_percentage": 1.12
+        },
+        "ay_003": {
+            "data_type": "float64",
+            "unique_values": 1032,
+            "missing_values": 671,
+            "missing_percentage": 1.12
+        },
+        "ay_004": {
+            "data_type": "float64",
+            "unique_values": 1767,
+            "missing_values": 671,
+            "missing_percentage": 1.12
+        },
+        "ay_005": {
+            "data_type": "float64",
+            "unique_values": 19696,
+            "missing_values": 671,
+            "missing_percentage": 1.12
+        },
+        "ay_006": {
+            "data_type": "float64",
+            "unique_values": 34628,
+            "missing_values": 671,
+            "missing_percentage": 1.12
+        },
+        "ay_007": {
+            "data_type": "float64",
+            "unique_values": 38651,
+            "missing_values": 671,
+            "missing_percentage": 1.12
+        },
+        "ay_008": {
+            "data_type": "float64",
+            "unique_values": 37822,
+            "missing_values": 671,
+            "missing_percentage": 1.12
+        },
+        "ay_009": {
+            "data_type": "float64",
+            "unique_values": 447,
+            "missing_values": 671,
+            "missing_percentage": 1.12
+        },
+        "az_000": {
+            "data_type": "float64",
+            "unique_values": 9184,
+            "missing_values": 671,
+            "missing_percentage": 1.12
+        },
+        "az_001": {
+            "data_type": "float64",
+            "unique_values": 7378,
+            "missing_values": 671,
+            "missing_percentage": 1.12
+        },
+        "az_002": {
+            "data_type": "float64",
+            "unique_values": 9064,
+            "missing_values": 671,
+            "missing_percentage": 1.12
+        },
+        "az_003": {
+            "data_type": "float64",
+            "unique_values": 21530,
+            "missing_values": 671,
+            "missing_percentage": 1.12
+        },
+        "az_004": {
+            "data_type": "float64",
+            "unique_values": 34077,
+            "missing_values": 671,
+            "missing_percentage": 1.12
+        },
+        "az_005": {
+            "data_type": "float64",
+            "unique_values": 44601,
+            "missing_values": 671,
+            "missing_percentage": 1.12
+        },
+        "az_006": {
+            "data_type": "float64",
+            "unique_values": 12306,
+            "missing_values": 671,
+            "missing_percentage": 1.12
+        },
+        "az_007": {
+            "data_type": "float64",
+            "unique_values": 3876,
+            "missing_values": 671,
+            "missing_percentage": 1.12
+        },
+        "az_008": {
+            "data_type": "float64",
+            "unique_values": 1271,
+            "missing_values": 671,
+            "missing_percentage": 1.12
+        },
+        "az_009": {
+            "data_type": "float64",
+            "unique_values": 336,
+            "missing_values": 671,
+            "missing_percentage": 1.12
+        },
+        "ba_000": {
+            "data_type": "float64",
+            "unique_values": 44840,
+            "missing_values": 688,
+            "missing_percentage": 1.15
+        },
+        "ba_001": {
+            "data_type": "float64",
+            "unique_values": 40164,
+            "missing_values": 688,
+            "missing_percentage": 1.15
+        },
+        "ba_002": {
+            "data_type": "float64",
+            "unique_values": 35958,
+            "missing_values": 688,
+            "missing_percentage": 1.15
+        },
+        "ba_003": {
+            "data_type": "float64",
+            "unique_values": 32914,
+            "missing_values": 688,
+            "missing_percentage": 1.15
+        },
+        "ba_004": {
+            "data_type": "float64",
+            "unique_values": 30673,
+            "missing_values": 688,
+            "missing_percentage": 1.15
+        },
+        "ba_005": {
+            "data_type": "float64",
+            "unique_values": 29593,
+            "missing_values": 688,
+            "missing_percentage": 1.15
+        },
+        "ba_006": {
+            "data_type": "float64",
+            "unique_values": 29281,
+            "missing_values": 688,
+            "missing_percentage": 1.15
+        },
+        "ba_007": {
+            "data_type": "float64",
+            "unique_values": 25166,
+            "missing_values": 688,
+            "missing_percentage": 1.15
+        },
+        "ba_008": {
+            "data_type": "float64",
+            "unique_values": 11816,
+            "missing_values": 688,
+            "missing_percentage": 1.15
+        },
+        "ba_009": {
+            "data_type": "float64",
+            "unique_values": 6797,
+            "missing_values": 688,
+            "missing_percentage": 1.15
+        },
+        "bb_000": {
+            "data_type": "float64",
+            "unique_values": 49392,
+            "missing_values": 645,
+            "missing_percentage": 1.08
+        },
+        "bc_000": {
+            "data_type": "float64",
+            "unique_values": 2807,
+            "missing_values": 2725,
+            "missing_percentage": 4.54
+        },
+        "bd_000": {
+            "data_type": "float64",
+            "unique_values": 3565,
+            "missing_values": 2727,
+            "missing_percentage": 4.54
+        },
+        "be_000": {
+            "data_type": "float64",
+            "unique_values": 3918,
+            "missing_values": 2503,
+            "missing_percentage": 4.17
+        },
+        "bf_000": {
+            "data_type": "float64",
+            "unique_values": 1098,
+            "missing_values": 2500,
+            "missing_percentage": 4.17
+        },
+        "bg_000": {
+            "data_type": "float64",
+            "unique_values": 43568,
+            "missing_values": 642,
+            "missing_percentage": 1.07
+        },
+        "bh_000": {
+            "data_type": "float64",
+            "unique_values": 25240,
+            "missing_values": 642,
+            "missing_percentage": 1.07
+        },
+        "bi_000": {
+            "data_type": "float64",
+            "unique_values": 42098,
+            "missing_values": 589,
+            "missing_percentage": 0.98
+        },
+        "bj_000": {
+            "data_type": "float64",
+            "unique_values": 38359,
+            "missing_values": 589,
+            "missing_percentage": 0.98
+        },
+        "bk_000": {
+            "data_type": "float64",
+            "unique_values": 12917,
+            "missing_values": 23034,
+            "missing_percentage": 38.39
+        },
+        "bl_000": {
+            "data_type": "float64",
+            "unique_values": 11969,
+            "missing_values": 27277,
+            "missing_percentage": 45.46
+        },
+        "bm_000": {
+            "data_type": "float64",
+            "unique_values": 9037,
+            "missing_values": 39549,
+            "missing_percentage": 65.92
+        },
+        "bn_000": {
+            "data_type": "float64",
+            "unique_values": 7096,
+            "missing_values": 44009,
+            "missing_percentage": 73.35
+        },
+        "bo_000": {
+            "data_type": "float64",
+            "unique_values": 5838,
+            "missing_values": 46333,
+            "missing_percentage": 77.22
+        },
+        "bp_000": {
+            "data_type": "float64",
+            "unique_values": 4968,
+            "missing_values": 47740,
+            "missing_percentage": 79.57
+        },
+        "bq_000": {
+            "data_type": "float64",
+            "unique_values": 4276,
+            "missing_values": 48722,
+            "missing_percentage": 81.2
+        },
+        "br_000": {
+            "data_type": "float64",
+            "unique_values": 3806,
+            "missing_values": 49264,
+            "missing_percentage": 82.11
+        },
+        "bs_000": {
+            "data_type": "float64",
+            "unique_values": 12834,
+            "missing_values": 726,
+            "missing_percentage": 1.21
+        },
+        "bt_000": {
+            "data_type": "float64",
+            "unique_values": 45480,
+            "missing_values": 167,
+            "missing_percentage": 0.28
+        },
+        "bu_000": {
+            "data_type": "float64",
+            "unique_values": 49349,
+            "missing_values": 691,
+            "missing_percentage": 1.15
+        },
+        "bv_000": {
+            "data_type": "float64",
+            "unique_values": 49346,
+            "missing_values": 691,
+            "missing_percentage": 1.15
+        },
+        "bx_000": {
+            "data_type": "float64",
+            "unique_values": 52848,
+            "missing_values": 3257,
+            "missing_percentage": 5.43
+        },
+        "by_000": {
+            "data_type": "float64",
+            "unique_values": 22627,
+            "missing_values": 473,
+            "missing_percentage": 0.79
+        },
+        "bz_000": {
+            "data_type": "float64",
+            "unique_values": 16547,
+            "missing_values": 2723,
+            "missing_percentage": 4.54
+        },
+        "ca_000": {
+            "data_type": "float64",
+            "unique_values": 28318,
+            "missing_values": 4356,
+            "missing_percentage": 7.26
+        },
+        "cb_000": {
+            "data_type": "float64",
+            "unique_values": 30170,
+            "missing_values": 726,
+            "missing_percentage": 1.21
+        },
+        "cc_000": {
+            "data_type": "float64",
+            "unique_values": 43859,
+            "missing_values": 3255,
+            "missing_percentage": 5.42
+        },
+        "cd_000": {
+            "data_type": "float64",
+            "unique_values": 1,
+            "missing_values": 676,
+            "missing_percentage": 1.13
+        },
+        "ce_000": {
+            "data_type": "float64",
+            "unique_values": 22075,
+            "missing_values": 2502,
+            "missing_percentage": 4.17
+        },
+        "cf_000": {
+            "data_type": "float64",
+            "unique_values": 525,
+            "missing_values": 14861,
+            "missing_percentage": 24.77
+        },
+        "cg_000": {
+            "data_type": "float64",
+            "unique_values": 646,
+            "missing_values": 14861,
+            "missing_percentage": 24.77
+        },
+        "ch_000": {
+            "data_type": "float64",
+            "unique_values": 2,
+            "missing_values": 14861,
+            "missing_percentage": 24.77
+        },
+        "ci_000": {
+            "data_type": "float64",
+            "unique_values": 45964,
+            "missing_values": 338,
+            "missing_percentage": 0.56
+        },
+        "cj_000": {
+            "data_type": "float64",
+            "unique_values": 7617,
+            "missing_values": 338,
+            "missing_percentage": 0.56
+        },
+        "ck_000": {
+            "data_type": "float64",
+            "unique_values": 45043,
+            "missing_values": 338,
+            "missing_percentage": 0.56
+        },
+        "cl_000": {
+            "data_type": "float64",
+            "unique_values": 972,
+            "missing_values": 9553,
+            "missing_percentage": 15.92
+        },
+        "cm_000": {
+            "data_type": "float64",
+            "unique_values": 2123,
+            "missing_values": 9877,
+            "missing_percentage": 16.46
+        },
+        "cn_000": {
+            "data_type": "float64",
+            "unique_values": 1530,
+            "missing_values": 687,
+            "missing_percentage": 1.14
+        },
+        "cn_001": {
+            "data_type": "float64",
+            "unique_values": 5419,
+            "missing_values": 687,
+            "missing_percentage": 1.14
+        },
+        "cn_002": {
+            "data_type": "float64",
+            "unique_values": 14789,
+            "missing_values": 687,
+            "missing_percentage": 1.14
+        },
+        "cn_003": {
+            "data_type": "float64",
+            "unique_values": 34110,
+            "missing_values": 687,
+            "missing_percentage": 1.14
+        },
+        "cn_004": {
+            "data_type": "float64",
+            "unique_values": 42086,
+            "missing_values": 687,
+            "missing_percentage": 1.14
+        },
+        "cn_005": {
+            "data_type": "float64",
+            "unique_values": 38554,
+            "missing_values": 687,
+            "missing_percentage": 1.14
+        },
+        "cn_006": {
+            "data_type": "float64",
+            "unique_values": 32426,
+            "missing_values": 687,
+            "missing_percentage": 1.14
+        },
+        "cn_007": {
+            "data_type": "float64",
+            "unique_values": 21996,
+            "missing_values": 687,
+            "missing_percentage": 1.14
+        },
+        "cn_008": {
+            "data_type": "float64",
+            "unique_values": 10117,
+            "missing_values": 687,
+            "missing_percentage": 1.14
+        },
+        "cn_009": {
+            "data_type": "float64",
+            "unique_values": 3055,
+            "missing_values": 687,
+            "missing_percentage": 1.14
+        },
+        "co_000": {
+            "data_type": "float64",
+            "unique_values": 1860,
+            "missing_values": 14861,
+            "missing_percentage": 24.77
+        },
+        "cp_000": {
+            "data_type": "float64",
+            "unique_values": 2315,
+            "missing_values": 2724,
+            "missing_percentage": 4.54
+        },
+        "cq_000": {
+            "data_type": "float64",
+            "unique_values": 49347,
+            "missing_values": 691,
+            "missing_percentage": 1.15
+        },
+        "cr_000": {
+            "data_type": "float64",
+            "unique_values": 74,
+            "missing_values": 46329,
+            "missing_percentage": 77.22
+        },
+        "cs_000": {
+            "data_type": "float64",
+            "unique_values": 9297,
+            "missing_values": 669,
+            "missing_percentage": 1.12
+        },
+        "cs_001": {
+            "data_type": "float64",
+            "unique_values": 3343,
+            "missing_values": 669,
+            "missing_percentage": 1.12
+        },
+        "cs_002": {
+            "data_type": "float64",
+            "unique_values": 28277,
+            "missing_values": 669,
+            "missing_percentage": 1.12
+        },
+        "cs_003": {
+            "data_type": "float64",
+            "unique_values": 35193,
+            "missing_values": 669,
+            "missing_percentage": 1.12
+        },
+        "cs_004": {
+            "data_type": "float64",
+            "unique_values": 34558,
+            "missing_values": 669,
+            "missing_percentage": 1.12
+        },
+        "cs_005": {
+            "data_type": "float64",
+            "unique_values": 42558,
+            "missing_values": 669,
+            "missing_percentage": 1.12
+        },
+        "cs_006": {
+            "data_type": "float64",
+            "unique_values": 40916,
+            "missing_values": 669,
+            "missing_percentage": 1.12
+        },
+        "cs_007": {
+            "data_type": "float64",
+            "unique_values": 17300,
+            "missing_values": 669,
+            "missing_percentage": 1.12
+        },
+        "cs_008": {
+            "data_type": "float64",
+            "unique_values": 773,
+            "missing_values": 669,
+            "missing_percentage": 1.12
+        },
+        "cs_009": {
+            "data_type": "float64",
+            "unique_values": 53,
+            "missing_values": 669,
+            "missing_percentage": 1.12
+        },
+        "ct_000": {
+            "data_type": "float64",
+            "unique_values": 2617,
+            "missing_values": 13808,
+            "missing_percentage": 23.01
+        },
+        "cu_000": {
+            "data_type": "float64",
+            "unique_values": 3519,
+            "missing_values": 13808,
+            "missing_percentage": 23.01
+        },
+        "cv_000": {
+            "data_type": "float64",
+            "unique_values": 32928,
+            "missing_values": 13808,
+            "missing_percentage": 23.01
+        },
+        "cx_000": {
+            "data_type": "float64",
+            "unique_values": 25236,
+            "missing_values": 13808,
+            "missing_percentage": 23.01
+        },
+        "cy_000": {
+            "data_type": "float64",
+            "unique_values": 748,
+            "missing_values": 13808,
+            "missing_percentage": 23.01
+        },
+        "cz_000": {
+            "data_type": "float64",
+            "unique_values": 10727,
+            "missing_values": 13808,
+            "missing_percentage": 23.01
+        },
+        "da_000": {
+            "data_type": "float64",
+            "unique_values": 263,
+            "missing_values": 13808,
+            "missing_percentage": 23.01
+        },
+        "db_000": {
+            "data_type": "float64",
+            "unique_values": 146,
+            "missing_values": 13808,
+            "missing_percentage": 23.01
+        },
+        "dc_000": {
+            "data_type": "float64",
+            "unique_values": 33177,
+            "missing_values": 13808,
+            "missing_percentage": 23.01
+        },
+        "dd_000": {
+            "data_type": "float64",
+            "unique_values": 6563,
+            "missing_values": 2503,
+            "missing_percentage": 4.17
+        },
+        "de_000": {
+            "data_type": "float64",
+            "unique_values": 1893,
+            "missing_values": 2724,
+            "missing_percentage": 4.54
+        },
+        "df_000": {
+            "data_type": "float64",
+            "unique_values": 402,
+            "missing_values": 4008,
+            "missing_percentage": 6.68
+        },
+        "dg_000": {
+            "data_type": "float64",
+            "unique_values": 1313,
+            "missing_values": 4008,
+            "missing_percentage": 6.68
+        },
+        "dh_000": {
+            "data_type": "float64",
+            "unique_values": 1055,
+            "missing_values": 4008,
+            "missing_percentage": 6.68
+        },
+        "di_000": {
+            "data_type": "float64",
+            "unique_values": 5618,
+            "missing_values": 4006,
+            "missing_percentage": 6.68
+        },
+        "dj_000": {
+            "data_type": "float64",
+            "unique_values": 72,
+            "missing_values": 4007,
+            "missing_percentage": 6.68
+        },
+        "dk_000": {
+            "data_type": "float64",
+            "unique_values": 256,
+            "missing_values": 4007,
+            "missing_percentage": 6.68
+        },
+        "dl_000": {
+            "data_type": "float64",
+            "unique_values": 181,
+            "missing_values": 4008,
+            "missing_percentage": 6.68
+        },
+        "dm_000": {
+            "data_type": "float64",
+            "unique_values": 221,
+            "missing_values": 4009,
+            "missing_percentage": 6.68
+        },
+        "dn_000": {
+            "data_type": "float64",
+            "unique_values": 21098,
+            "missing_values": 691,
+            "missing_percentage": 1.15
+        },
+        "do_000": {
+            "data_type": "float64",
+            "unique_values": 20514,
+            "missing_values": 2724,
+            "missing_percentage": 4.54
+        },
+        "dp_000": {
+            "data_type": "float64",
+            "unique_values": 11568,
+            "missing_values": 2726,
+            "missing_percentage": 4.54
+        },
+        "dq_000": {
+            "data_type": "float64",
+            "unique_values": 8110,
+            "missing_values": 2726,
+            "missing_percentage": 4.54
+        },
+        "dr_000": {
+            "data_type": "float64",
+            "unique_values": 6682,
+            "missing_values": 2726,
+            "missing_percentage": 4.54
+        },
+        "ds_000": {
+            "data_type": "float64",
+            "unique_values": 26312,
+            "missing_values": 2727,
+            "missing_percentage": 4.54
+        },
+        "dt_000": {
+            "data_type": "float64",
+            "unique_values": 15910,
+            "missing_values": 2727,
+            "missing_percentage": 4.54
+        },
+        "du_000": {
+            "data_type": "float64",
+            "unique_values": 28495,
+            "missing_values": 2726,
+            "missing_percentage": 4.54
+        },
+        "dv_000": {
+            "data_type": "float64",
+            "unique_values": 30139,
+            "missing_values": 2726,
+            "missing_percentage": 4.54
+        },
+        "dx_000": {
+            "data_type": "float64",
+            "unique_values": 14735,
+            "missing_values": 2723,
+            "missing_percentage": 4.54
+        },
+        "dy_000": {
+            "data_type": "float64",
+            "unique_values": 6311,
+            "missing_values": 2724,
+            "missing_percentage": 4.54
+        },
+        "dz_000": {
+            "data_type": "float64",
+            "unique_values": 47,
+            "missing_values": 2723,
+            "missing_percentage": 4.54
+        },
+        "ea_000": {
+            "data_type": "float64",
+            "unique_values": 134,
+            "missing_values": 2723,
+            "missing_percentage": 4.54
+        },
+        "eb_000": {
+            "data_type": "float64",
+            "unique_values": 27831,
+            "missing_values": 4007,
+            "missing_percentage": 6.68
+        },
+        "ec_00": {
+            "data_type": "float64",
+            "unique_values": 31141,
+            "missing_values": 10239,
+            "missing_percentage": 17.07
+        },
+        "ed_000": {
+            "data_type": "float64",
+            "unique_values": 3930,
+            "missing_values": 9553,
+            "missing_percentage": 15.92
+        },
+        "ee_000": {
+            "data_type": "float64",
+            "unique_values": 41815,
+            "missing_values": 671,
+            "missing_percentage": 1.12
+        },
+        "ee_001": {
+            "data_type": "float64",
+            "unique_values": 38245,
+            "missing_values": 671,
+            "missing_percentage": 1.12
+        },
+        "ee_002": {
+            "data_type": "float64",
+            "unique_values": 34488,
+            "missing_values": 671,
+            "missing_percentage": 1.12
+        },
+        "ee_003": {
+            "data_type": "float64",
+            "unique_values": 31711,
+            "missing_values": 671,
+            "missing_percentage": 1.12
+        },
+        "ee_004": {
+            "data_type": "float64",
+            "unique_values": 35188,
+            "missing_values": 671,
+            "missing_percentage": 1.12
+        },
+        "ee_005": {
+            "data_type": "float64",
+            "unique_values": 36288,
+            "missing_values": 671,
+            "missing_percentage": 1.12
+        },
+        "ee_006": {
+            "data_type": "float64",
+            "unique_values": 31795,
+            "missing_values": 671,
+            "missing_percentage": 1.12
+        },
+        "ee_007": {
+            "data_type": "float64",
+            "unique_values": 30469,
+            "missing_values": 671,
+            "missing_percentage": 1.12
+        },
+        "ee_008": {
+            "data_type": "float64",
+            "unique_values": 24213,
+            "missing_values": 671,
+            "missing_percentage": 1.12
+        },
+        "ee_009": {
+            "data_type": "float64",
+            "unique_values": 9724,
+            "missing_values": 671,
+            "missing_percentage": 1.12
+        },
+        "ef_000": {
+            "data_type": "float64",
+            "unique_values": 28,
+            "missing_values": 2724,
+            "missing_percentage": 4.54
+        },
+        "eg_000": {
+            "data_type": "float64",
+            "unique_values": 49,
+            "missing_values": 2723,
+            "missing_percentage": 4.54
+        }
+    }
+}

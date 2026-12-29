@@ -1,0 +1,128 @@
+{
+    "dataset_name": "AI4I-2020.csv",
+    "rows": 10000,
+    "columns": 14,
+    "missing_values_total": 0,
+    "duplicate_rows": 0,
+    "numeric_columns": [
+        "UDI",
+        "Air temperature [K]",
+        "Process temperature [K]",
+        "Rotational speed [rpm]",
+        "Torque [Nm]",
+        "Tool wear [min]",
+        "Machine failure",
+        "TWF",
+        "HDF",
+        "PWF",
+        "OSF",
+        "RNF"
+    ],
+    "categorical_columns": [
+        "Product ID",
+        "Type"
+    ],
+    "binary_columns": [
+        "Machine failure",
+        "TWF",
+        "HDF",
+        "PWF",
+        "OSF",
+        "RNF"
+    ],
+    "possible_failure_targets": [
+        "Machine failure"
+    ],
+    "possible_rul_targets": [],
+    "possible_id_columns": [
+        "UDI",
+        "Product ID"
+    ],
+    "possible_time_columns": [],
+    "column_details": {
+        "UDI": {
+            "data_type": "int64",
+            "unique_values": 10000,
+            "missing_values": 0,
+            "missing_percentage": 0.0
+        },
+        "Product ID": {
+            "data_type": "str",
+            "unique_values": 10000,
+            "missing_values": 0,
+            "missing_percentage": 0.0
+        },
+        "Type": {
+            "data_type": "str",
+            "unique_values": 3,
+            "missing_values": 0,
+            "missing_percentage": 0.0
+        },
+        "Air temperature [K]": {
+            "data_type": "float64",
+            "unique_values": 93,
+            "missing_values": 0,
+            "missing_percentage": 0.0
+        },
+        "Process temperature [K]": {
+            "data_type": "float64",
+            "unique_values": 82,
+            "missing_values": 0,
+            "missing_percentage": 0.0
+        },
+        "Rotational speed [rpm]": {
+            "data_type": "int64",
+            "unique_values": 941,
+            "missing_values": 0,
+            "missing_percentage": 0.0
+        },
+        "Torque [Nm]": {
+            "data_type": "float64",
+            "unique_values": 577,
+            "missing_values": 0,
+            "missing_percentage": 0.0
+        },
+        "Tool wear [min]": {
+            "data_type": "int64",
+            "unique_values": 246,
+            "missing_values": 0,
+            "missing_percentage": 0.0
+        },
+        "Machine failure": {
+            "data_type": "int64",
+            "unique_values": 2,
+            "missing_values": 0,
+            "missing_percentage": 0.0
+        },
+        "TWF": {
+            "data_type": "int64",
+            "unique_values": 2,
+            "missing_values": 0,
+            "missing_percentage": 0.0
+        },
+        "HDF": {
+            "data_type": "int64",
+            "unique_values": 2,
+            "missing_values": 0,
+            "missing_percentage": 0.0
+        },
+        "PWF": {
+            "data_type": "int64",
+            "unique_values": 2,
+            "missing_values": 0,
+            "missing_percentage": 0.0
+        },
+        "OSF": {
+            "data_type": "int64",
+            "unique_values": 2,
+            "missing_values": 0,
+            "missing_percentage": 0.0
+        },
+        "RNF": {
+            "data_type": "int64",
+            "unique_values": 2,
+            "missing_values": 0,
+            "missing_percentage": 0.0
+        }
+    }
+}
