@@ -1,0 +1,2 @@
+dataset,model,optimized_threshold,test_samples,normal_samples,failure_samples,accuracy,precision,recall,f1_score,f2_score,pr_auc,roc_auc,true_negatives,false_positives,false_negatives,true_positives,evaluation_split,threshold_selected_using
+AI4I-2020,XGBoost,0.1,1500,1449,51,0.9533333333333334,0.4144144144144144,0.9019607843137255,0.5679012345679012,0.7301587301587301,0.7925178102448562,0.9737208893219123,1384,65,5,46,test,validation

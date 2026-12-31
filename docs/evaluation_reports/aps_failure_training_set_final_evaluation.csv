@@ -1,0 +1,2 @@
+dataset,model,optimized_threshold,test_samples,normal_samples,failure_samples,accuracy,precision,recall,f1_score,f2_score,pr_auc,roc_auc,true_negatives,false_positives,false_negatives,true_positives,evaluation_split,threshold_selected_using
+aps_failure_training_set,XGBoost,0.64,9000,8850,150,0.9946666666666667,0.8227848101265823,0.8666666666666667,0.8441558441558441,0.8575197889182058,0.9228138884611345,0.989757438794727,8822,28,20,130,test,validation
