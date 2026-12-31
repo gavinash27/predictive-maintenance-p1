@@ -1,0 +1,14 @@
+{
+    "dataset": "AI4I-2020",
+    "selection_metric": "PR_AUC",
+    "best_model": "XGBoost",
+    "best_validation_pr_auc": 0.7056930572881278,
+    "threshold_used_for_comparison": 0.5,
+    "models_trained": [
+        "Logistic Regression",
+        "Random Forest",
+        "Extra Trees",
+        "XGBoost"
+    ],
+    "test_dataset_used_for_selection": false
+}

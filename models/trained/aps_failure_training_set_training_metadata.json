@@ -1,0 +1,14 @@
+{
+    "dataset": "aps_failure_training_set",
+    "selection_metric": "PR_AUC",
+    "best_model": "XGBoost",
+    "best_validation_pr_auc": 0.8667336082959451,
+    "threshold_used_for_comparison": 0.5,
+    "models_trained": [
+        "Logistic Regression",
+        "Random Forest",
+        "Extra Trees",
+        "XGBoost"
+    ],
+    "test_dataset_used_for_selection": false
+}
