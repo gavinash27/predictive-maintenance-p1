@@ -1,0 +1,989 @@
+{
+    "dataset_name": "aps_failure_training_set.csv",
+    "total_rows": 60000,
+    "total_columns": 171,
+    "selected_target": "class",
+    "positive_failure_label": "pos",
+    "target_missing_values": 0,
+    "class_distribution": {
+        "neg": 59000,
+        "pos": 1000
+    },
+    "selected_features": [
+        "aa_000",
+        "ac_000",
+        "ad_000",
+        "ae_000",
+        "af_000",
+        "ag_000",
+        "ag_001",
+        "ag_002",
+        "ag_003",
+        "ag_004",
+        "ag_005",
+        "ag_006",
+        "ag_007",
+        "ag_008",
+        "ag_009",
+        "ah_000",
+        "ai_000",
+        "aj_000",
+        "ak_000",
+        "al_000",
+        "am_0",
+        "an_000",
+        "ao_000",
+        "ap_000",
+        "aq_000",
+        "ar_000",
+        "as_000",
+        "at_000",
+        "au_000",
+        "av_000",
+        "ax_000",
+        "ay_000",
+        "ay_001",
+        "ay_002",
+        "ay_003",
+        "ay_004",
+        "ay_005",
+        "ay_006",
+        "ay_007",
+        "ay_008",
+        "ay_009",
+        "az_000",
+        "az_001",
+        "az_002",
+        "az_003",
+        "az_004",
+        "az_005",
+        "az_006",
+        "az_007",
+        "az_008",
+        "az_009",
+        "ba_000",
+        "ba_001",
+        "ba_002",
+        "ba_003",
+        "ba_004",
+        "ba_005",
+        "ba_006",
+        "ba_007",
+        "ba_008",
+        "ba_009",
+        "bb_000",
+        "bc_000",
+        "bd_000",
+        "be_000",
+        "bf_000",
+        "bg_000",
+        "bh_000",
+        "bi_000",
+        "bj_000",
+        "bk_000",
+        "bs_000",
+        "bt_000",
+        "bu_000",
+        "bv_000",
+        "bx_000",
+        "by_000",
+        "bz_000",
+        "ca_000",
+        "cb_000",
+        "cc_000",
+        "ce_000",
+        "cf_000",
+        "cg_000",
+        "ch_000",
+        "ci_000",
+        "cj_000",
+        "ck_000",
+        "cl_000",
+        "cm_000",
+        "cn_000",
+        "cn_001",
+        "cn_002",
+        "cn_003",
+        "cn_004",
+        "cn_005",
+        "cn_006",
+        "cn_007",
+        "cn_008",
+        "cn_009",
+        "co_000",
+        "cp_000",
+        "cq_000",
+        "cs_000",
+        "cs_001",
+        "cs_002",
+        "cs_003",
+        "cs_004",
+        "cs_005",
+        "cs_006",
+        "cs_007",
+        "cs_008",
+        "cs_009",
+        "ct_000",
+        "cu_000",
+        "cv_000",
+        "cx_000",
+        "cy_000",
+        "cz_000",
+        "da_000",
+        "db_000",
+        "dc_000",
+        "dd_000",
+        "de_000",
+        "df_000",
+        "dg_000",
+        "dh_000",
+        "di_000",
+        "dj_000",
+        "dk_000",
+        "dl_000",
+        "dm_000",
+        "dn_000",
+        "do_000",
+        "dp_000",
+        "dq_000",
+        "dr_000",
+        "ds_000",
+        "dt_000",
+        "du_000",
+        "dv_000",
+        "dx_000",
+        "dy_000",
+        "dz_000",
+        "ea_000",
+        "eb_000",
+        "ec_00",
+        "ed_000",
+        "ee_000",
+        "ee_001",
+        "ee_002",
+        "ee_003",
+        "ee_004",
+        "ee_005",
+        "ee_006",
+        "ee_007",
+        "ee_008",
+        "ee_009",
+        "ef_000",
+        "eg_000"
+    ],
+    "numeric_features": [
+        "aa_000",
+        "ac_000",
+        "ad_000",
+        "ae_000",
+        "af_000",
+        "ag_000",
+        "ag_001",
+        "ag_002",
+        "ag_003",
+        "ag_004",
+        "ag_005",
+        "ag_006",
+        "ag_007",
+        "ag_008",
+        "ag_009",
+        "ah_000",
+        "ai_000",
+        "aj_000",
+        "ak_000",
+        "al_000",
+        "am_0",
+        "an_000",
+        "ao_000",
+        "ap_000",
+        "aq_000",
+        "ar_000",
+        "as_000",
+        "at_000",
+        "au_000",
+        "av_000",
+        "ax_000",
+        "ay_000",
+        "ay_001",
+        "ay_002",
+        "ay_003",
+        "ay_004",
+        "ay_005",
+        "ay_006",
+        "ay_007",
+        "ay_008",
+        "ay_009",
+        "az_000",
+        "az_001",
+        "az_002",
+        "az_003",
+        "az_004",
+        "az_005",
+        "az_006",
+        "az_007",
+        "az_008",
+        "az_009",
+        "ba_000",
+        "ba_001",
+        "ba_002",
+        "ba_003",
+        "ba_004",
+        "ba_005",
+        "ba_006",
+        "ba_007",
+        "ba_008",
+        "ba_009",
+        "bb_000",
+        "bc_000",
+        "bd_000",
+        "be_000",
+        "bf_000",
+        "bg_000",
+        "bh_000",
+        "bi_000",
+        "bj_000",
+        "bk_000",
+        "bs_000",
+        "bt_000",
+        "bu_000",
+        "bv_000",
+        "bx_000",
+        "by_000",
+        "bz_000",
+        "ca_000",
+        "cb_000",
+        "cc_000",
+        "ce_000",
+        "cf_000",
+        "cg_000",
+        "ch_000",
+        "ci_000",
+        "cj_000",
+        "ck_000",
+        "cl_000",
+        "cm_000",
+        "cn_000",
+        "cn_001",
+        "cn_002",
+        "cn_003",
+        "cn_004",
+        "cn_005",
+        "cn_006",
+        "cn_007",
+        "cn_008",
+        "cn_009",
+        "co_000",
+        "cp_000",
+        "cq_000",
+        "cs_000",
+        "cs_001",
+        "cs_002",
+        "cs_003",
+        "cs_004",
+        "cs_005",
+        "cs_006",
+        "cs_007",
+        "cs_008",
+        "cs_009",
+        "ct_000",
+        "cu_000",
+        "cv_000",
+        "cx_000",
+        "cy_000",
+        "cz_000",
+        "da_000",
+        "db_000",
+        "dc_000",
+        "dd_000",
+        "de_000",
+        "df_000",
+        "dg_000",
+        "dh_000",
+        "di_000",
+        "dj_000",
+        "dk_000",
+        "dl_000",
+        "dm_000",
+        "dn_000",
+        "do_000",
+        "dp_000",
+        "dq_000",
+        "dr_000",
+        "ds_000",
+        "dt_000",
+        "du_000",
+        "dv_000",
+        "dx_000",
+        "dy_000",
+        "dz_000",
+        "ea_000",
+        "eb_000",
+        "ec_00",
+        "ed_000",
+        "ee_000",
+        "ee_001",
+        "ee_002",
+        "ee_003",
+        "ee_004",
+        "ee_005",
+        "ee_006",
+        "ee_007",
+        "ee_008",
+        "ee_009",
+        "ef_000",
+        "eg_000"
+    ],
+    "categorical_features": [],
+    "excluded_features": {
+        "ab_000": "High missing values: 77.22%",
+        "bl_000": "High missing values: 45.46%",
+        "bm_000": "High missing values: 65.92%",
+        "bn_000": "High missing values: 73.35%",
+        "bo_000": "High missing values: 77.22%",
+        "bp_000": "High missing values: 79.57%",
+        "bq_000": "High missing values: 81.20%",
+        "br_000": "High missing values: 82.11%",
+        "cd_000": "Constant or empty column",
+        "cr_000": "High missing values: 77.22%"
+    },
+    "features_requiring_review": [
+        {
+            "column": "ac_000",
+            "missing_percentage": 5.56
+        },
+        {
+            "column": "ad_000",
+            "missing_percentage": 24.77
+        },
+        {
+            "column": "ae_000",
+            "missing_percentage": 4.17
+        },
+        {
+            "column": "af_000",
+            "missing_percentage": 4.17
+        },
+        {
+            "column": "ag_000",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "ag_001",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "ag_002",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "ag_003",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "ag_004",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "ag_005",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "ag_006",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "ag_007",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "ag_008",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "ag_009",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "ah_000",
+            "missing_percentage": 1.08
+        },
+        {
+            "column": "ai_000",
+            "missing_percentage": 1.05
+        },
+        {
+            "column": "aj_000",
+            "missing_percentage": 1.05
+        },
+        {
+            "column": "ak_000",
+            "missing_percentage": 7.33
+        },
+        {
+            "column": "al_000",
+            "missing_percentage": 1.07
+        },
+        {
+            "column": "am_0",
+            "missing_percentage": 1.05
+        },
+        {
+            "column": "an_000",
+            "missing_percentage": 1.07
+        },
+        {
+            "column": "ao_000",
+            "missing_percentage": 0.98
+        },
+        {
+            "column": "ap_000",
+            "missing_percentage": 1.07
+        },
+        {
+            "column": "aq_000",
+            "missing_percentage": 0.98
+        },
+        {
+            "column": "ar_000",
+            "missing_percentage": 4.54
+        },
+        {
+            "column": "as_000",
+            "missing_percentage": 1.05
+        },
+        {
+            "column": "at_000",
+            "missing_percentage": 1.05
+        },
+        {
+            "column": "au_000",
+            "missing_percentage": 1.05
+        },
+        {
+            "column": "av_000",
+            "missing_percentage": 4.17
+        },
+        {
+            "column": "ax_000",
+            "missing_percentage": 4.17
+        },
+        {
+            "column": "ay_000",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "ay_001",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "ay_002",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "ay_003",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "ay_004",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "ay_005",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "ay_006",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "ay_007",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "ay_008",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "ay_009",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "az_000",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "az_001",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "az_002",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "az_003",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "az_004",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "az_005",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "az_006",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "az_007",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "az_008",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "az_009",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "ba_000",
+            "missing_percentage": 1.15
+        },
+        {
+            "column": "ba_001",
+            "missing_percentage": 1.15
+        },
+        {
+            "column": "ba_002",
+            "missing_percentage": 1.15
+        },
+        {
+            "column": "ba_003",
+            "missing_percentage": 1.15
+        },
+        {
+            "column": "ba_004",
+            "missing_percentage": 1.15
+        },
+        {
+            "column": "ba_005",
+            "missing_percentage": 1.15
+        },
+        {
+            "column": "ba_006",
+            "missing_percentage": 1.15
+        },
+        {
+            "column": "ba_007",
+            "missing_percentage": 1.15
+        },
+        {
+            "column": "ba_008",
+            "missing_percentage": 1.15
+        },
+        {
+            "column": "ba_009",
+            "missing_percentage": 1.15
+        },
+        {
+            "column": "bb_000",
+            "missing_percentage": 1.08
+        },
+        {
+            "column": "bc_000",
+            "missing_percentage": 4.54
+        },
+        {
+            "column": "bd_000",
+            "missing_percentage": 4.54
+        },
+        {
+            "column": "be_000",
+            "missing_percentage": 4.17
+        },
+        {
+            "column": "bf_000",
+            "missing_percentage": 4.17
+        },
+        {
+            "column": "bg_000",
+            "missing_percentage": 1.07
+        },
+        {
+            "column": "bh_000",
+            "missing_percentage": 1.07
+        },
+        {
+            "column": "bi_000",
+            "missing_percentage": 0.98
+        },
+        {
+            "column": "bj_000",
+            "missing_percentage": 0.98
+        },
+        {
+            "column": "bk_000",
+            "missing_percentage": 38.39
+        },
+        {
+            "column": "bs_000",
+            "missing_percentage": 1.21
+        },
+        {
+            "column": "bt_000",
+            "missing_percentage": 0.28
+        },
+        {
+            "column": "bu_000",
+            "missing_percentage": 1.15
+        },
+        {
+            "column": "bv_000",
+            "missing_percentage": 1.15
+        },
+        {
+            "column": "bx_000",
+            "missing_percentage": 5.43
+        },
+        {
+            "column": "by_000",
+            "missing_percentage": 0.79
+        },
+        {
+            "column": "bz_000",
+            "missing_percentage": 4.54
+        },
+        {
+            "column": "ca_000",
+            "missing_percentage": 7.26
+        },
+        {
+            "column": "cb_000",
+            "missing_percentage": 1.21
+        },
+        {
+            "column": "cc_000",
+            "missing_percentage": 5.42
+        },
+        {
+            "column": "ce_000",
+            "missing_percentage": 4.17
+        },
+        {
+            "column": "cf_000",
+            "missing_percentage": 24.77
+        },
+        {
+            "column": "cg_000",
+            "missing_percentage": 24.77
+        },
+        {
+            "column": "ch_000",
+            "missing_percentage": 24.77
+        },
+        {
+            "column": "ci_000",
+            "missing_percentage": 0.56
+        },
+        {
+            "column": "cj_000",
+            "missing_percentage": 0.56
+        },
+        {
+            "column": "ck_000",
+            "missing_percentage": 0.56
+        },
+        {
+            "column": "cl_000",
+            "missing_percentage": 15.92
+        },
+        {
+            "column": "cm_000",
+            "missing_percentage": 16.46
+        },
+        {
+            "column": "cn_000",
+            "missing_percentage": 1.14
+        },
+        {
+            "column": "cn_001",
+            "missing_percentage": 1.14
+        },
+        {
+            "column": "cn_002",
+            "missing_percentage": 1.14
+        },
+        {
+            "column": "cn_003",
+            "missing_percentage": 1.14
+        },
+        {
+            "column": "cn_004",
+            "missing_percentage": 1.14
+        },
+        {
+            "column": "cn_005",
+            "missing_percentage": 1.14
+        },
+        {
+            "column": "cn_006",
+            "missing_percentage": 1.14
+        },
+        {
+            "column": "cn_007",
+            "missing_percentage": 1.14
+        },
+        {
+            "column": "cn_008",
+            "missing_percentage": 1.14
+        },
+        {
+            "column": "cn_009",
+            "missing_percentage": 1.14
+        },
+        {
+            "column": "co_000",
+            "missing_percentage": 24.77
+        },
+        {
+            "column": "cp_000",
+            "missing_percentage": 4.54
+        },
+        {
+            "column": "cq_000",
+            "missing_percentage": 1.15
+        },
+        {
+            "column": "cs_000",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "cs_001",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "cs_002",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "cs_003",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "cs_004",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "cs_005",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "cs_006",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "cs_007",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "cs_008",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "cs_009",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "ct_000",
+            "missing_percentage": 23.01
+        },
+        {
+            "column": "cu_000",
+            "missing_percentage": 23.01
+        },
+        {
+            "column": "cv_000",
+            "missing_percentage": 23.01
+        },
+        {
+            "column": "cx_000",
+            "missing_percentage": 23.01
+        },
+        {
+            "column": "cy_000",
+            "missing_percentage": 23.01
+        },
+        {
+            "column": "cz_000",
+            "missing_percentage": 23.01
+        },
+        {
+            "column": "da_000",
+            "missing_percentage": 23.01
+        },
+        {
+            "column": "db_000",
+            "missing_percentage": 23.01
+        },
+        {
+            "column": "dc_000",
+            "missing_percentage": 23.01
+        },
+        {
+            "column": "dd_000",
+            "missing_percentage": 4.17
+        },
+        {
+            "column": "de_000",
+            "missing_percentage": 4.54
+        },
+        {
+            "column": "df_000",
+            "missing_percentage": 6.68
+        },
+        {
+            "column": "dg_000",
+            "missing_percentage": 6.68
+        },
+        {
+            "column": "dh_000",
+            "missing_percentage": 6.68
+        },
+        {
+            "column": "di_000",
+            "missing_percentage": 6.68
+        },
+        {
+            "column": "dj_000",
+            "missing_percentage": 6.68
+        },
+        {
+            "column": "dk_000",
+            "missing_percentage": 6.68
+        },
+        {
+            "column": "dl_000",
+            "missing_percentage": 6.68
+        },
+        {
+            "column": "dm_000",
+            "missing_percentage": 6.68
+        },
+        {
+            "column": "dn_000",
+            "missing_percentage": 1.15
+        },
+        {
+            "column": "do_000",
+            "missing_percentage": 4.54
+        },
+        {
+            "column": "dp_000",
+            "missing_percentage": 4.54
+        },
+        {
+            "column": "dq_000",
+            "missing_percentage": 4.54
+        },
+        {
+            "column": "dr_000",
+            "missing_percentage": 4.54
+        },
+        {
+            "column": "ds_000",
+            "missing_percentage": 4.54
+        },
+        {
+            "column": "dt_000",
+            "missing_percentage": 4.54
+        },
+        {
+            "column": "du_000",
+            "missing_percentage": 4.54
+        },
+        {
+            "column": "dv_000",
+            "missing_percentage": 4.54
+        },
+        {
+            "column": "dx_000",
+            "missing_percentage": 4.54
+        },
+        {
+            "column": "dy_000",
+            "missing_percentage": 4.54
+        },
+        {
+            "column": "dz_000",
+            "missing_percentage": 4.54
+        },
+        {
+            "column": "ea_000",
+            "missing_percentage": 4.54
+        },
+        {
+            "column": "eb_000",
+            "missing_percentage": 6.68
+        },
+        {
+            "column": "ec_00",
+            "missing_percentage": 17.07
+        },
+        {
+            "column": "ed_000",
+            "missing_percentage": 15.92
+        },
+        {
+            "column": "ee_000",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "ee_001",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "ee_002",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "ee_003",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "ee_004",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "ee_005",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "ee_006",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "ee_007",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "ee_008",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "ee_009",
+            "missing_percentage": 1.12
+        },
+        {
+            "column": "ef_000",
+            "missing_percentage": 4.54
+        },
+        {
+            "column": "eg_000",
+            "missing_percentage": 4.54
+        }
+    ],
+    "validation_status": "Potentially suitable for binary classification",
+    "missing_value_limit_percentage": 40.0
+}

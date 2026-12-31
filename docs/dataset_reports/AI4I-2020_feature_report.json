@@ -1,0 +1,42 @@
+{
+    "dataset_name": "AI4I-2020.csv",
+    "total_rows": 10000,
+    "total_columns": 14,
+    "selected_target": "Machine failure",
+    "positive_failure_label": "1",
+    "target_missing_values": 0,
+    "class_distribution": {
+        "0": 9661,
+        "1": 339
+    },
+    "selected_features": [
+        "Type",
+        "Air temperature [K]",
+        "Process temperature [K]",
+        "Rotational speed [rpm]",
+        "Torque [Nm]",
+        "Tool wear [min]"
+    ],
+    "numeric_features": [
+        "Air temperature [K]",
+        "Process temperature [K]",
+        "Rotational speed [rpm]",
+        "Torque [Nm]",
+        "Tool wear [min]"
+    ],
+    "categorical_features": [
+        "Type"
+    ],
+    "excluded_features": {
+        "UDI": "Possible ID column",
+        "Product ID": "Possible ID column",
+        "TWF": "Possible target leakage",
+        "HDF": "Possible target leakage",
+        "PWF": "Possible target leakage",
+        "OSF": "Possible target leakage",
+        "RNF": "Possible target leakage"
+    },
+    "features_requiring_review": [],
+    "validation_status": "Potentially suitable for binary classification",
+    "missing_value_limit_percentage": 40.0
+}
