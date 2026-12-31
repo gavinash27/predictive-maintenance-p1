@@ -10,5 +10,7 @@
         "Extra Trees",
         "XGBoost"
     ],
-    "test_dataset_used_for_selection": false
+    "test_dataset_used_for_selection": false,
+    "optimized_threshold": 0.64,
+    "threshold_selection_metric": "F2_Score"
 }
