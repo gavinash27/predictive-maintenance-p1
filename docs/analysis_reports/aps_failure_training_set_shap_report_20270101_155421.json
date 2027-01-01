@@ -1,0 +1,63 @@
+{
+    "dataset": "aps_failure_training_set",
+    "model": "XGBClassifier",
+    "threshold": 0.64,
+    "total_prediction_records": 60000,
+    "shap_records_explained": 600,
+    "predicted_failure_records_explained": 300,
+    "top_features": [
+        {
+            "Rank": 1,
+            "Feature": "numeric__aa_000",
+            "Mean_Absolute_SHAP": 1.0543465614318848
+        },
+        {
+            "Rank": 2,
+            "Feature": "numeric__ck_000",
+            "Mean_Absolute_SHAP": 1.0254424810409546
+        },
+        {
+            "Rank": 3,
+            "Feature": "numeric__ag_001",
+            "Mean_Absolute_SHAP": 0.6835954189300537
+        },
+        {
+            "Rank": 4,
+            "Feature": "numeric__ci_000",
+            "Mean_Absolute_SHAP": 0.5907209515571594
+        },
+        {
+            "Rank": 5,
+            "Feature": "numeric__ag_002",
+            "Mean_Absolute_SHAP": 0.4179081916809082
+        },
+        {
+            "Rank": 6,
+            "Feature": "numeric__ai_000",
+            "Mean_Absolute_SHAP": 0.33564063906669617
+        },
+        {
+            "Rank": 7,
+            "Feature": "numeric__bs_000",
+            "Mean_Absolute_SHAP": 0.3221031427383423
+        },
+        {
+            "Rank": 8,
+            "Feature": "numeric__ay_006",
+            "Mean_Absolute_SHAP": 0.3085644543170929
+        },
+        {
+            "Rank": 9,
+            "Feature": "numeric__ay_008",
+            "Mean_Absolute_SHAP": 0.2693578600883484
+        },
+        {
+            "Rank": 10,
+            "Feature": "numeric__cc_000",
+            "Mean_Absolute_SHAP": 0.2570527195930481
+        }
+    ],
+    "global_importance_file": "D:\\PROJECTS\\PREDICTIVE MAINTANENCE\\docs\\analysis_reports\\aps_failure_training_set_shap_global_20270101_155421.csv",
+    "local_explanations_file": "D:\\PROJECTS\\PREDICTIVE MAINTANENCE\\docs\\analysis_reports\\aps_failure_training_set_shap_local_20270101_155421.csv",
+    "summary_plot_file": "D:\\PROJECTS\\PREDICTIVE MAINTANENCE\\docs\\analysis_reports\\aps_failure_training_set_shap_summary_20270101_155421.png"
+}

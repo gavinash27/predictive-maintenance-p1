@@ -1,0 +1,22 @@
+{
+    "dataset": "AI4I-2020",
+    "prediction_file": "AI4I-2020_predictions_20261231_083727.csv",
+    "total_records": 10000,
+    "optimized_threshold": 0.1,
+    "priority_thresholds": {
+        "critical": 0.8,
+        "high": 0.5,
+        "optimized_prediction_threshold": 0.1
+    },
+    "alert_distribution": {
+        "predicted_failures": 520,
+        "early_warnings": 0,
+        "normal_monitoring": 9480
+    },
+    "maintenance_priority_counts": {
+        "critical": 297,
+        "high": 57,
+        "medium": 166,
+        "low": 9480
+    }
+}

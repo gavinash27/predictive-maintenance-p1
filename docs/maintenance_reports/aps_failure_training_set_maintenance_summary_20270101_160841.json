@@ -1,0 +1,19 @@
+{
+    "dataset": "aps_failure_training_set",
+    "prediction_file": "aps_failure_training_set_predictions_20261231_083752.csv",
+    "total_records": 60000,
+    "predicted_failure_records": 1047,
+    "optimized_threshold": 0.64,
+    "priority_thresholds": {
+        "critical": 0.8,
+        "high": 0.5,
+        "medium": 0.64,
+        "low": "Below 0.64"
+    },
+    "maintenance_priority_counts": {
+        "critical": 987,
+        "high": 101,
+        "medium": 0,
+        "low": 58912
+    }
+}

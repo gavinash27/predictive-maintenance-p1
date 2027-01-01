@@ -1,0 +1,53 @@
+{
+    "dataset": "AI4I-2020",
+    "model": "XGBClassifier",
+    "threshold": 0.1,
+    "total_prediction_records": 10000,
+    "shap_records_explained": 593,
+    "predicted_failure_records_explained": 300,
+    "top_features": [
+        {
+            "Rank": 1,
+            "Feature": "numeric__Torque [Nm]",
+            "Mean_Absolute_SHAP": 2.4012036323547363
+        },
+        {
+            "Rank": 2,
+            "Feature": "numeric__Tool wear [min]",
+            "Mean_Absolute_SHAP": 1.8561878204345703
+        },
+        {
+            "Rank": 3,
+            "Feature": "numeric__Rotational speed [rpm]",
+            "Mean_Absolute_SHAP": 1.415839672088623
+        },
+        {
+            "Rank": 4,
+            "Feature": "numeric__Air temperature [K]",
+            "Mean_Absolute_SHAP": 1.3687001466751099
+        },
+        {
+            "Rank": 5,
+            "Feature": "numeric__Process temperature [K]",
+            "Mean_Absolute_SHAP": 0.6509512662887573
+        },
+        {
+            "Rank": 6,
+            "Feature": "categorical__Type_H",
+            "Mean_Absolute_SHAP": 0.4736241102218628
+        },
+        {
+            "Rank": 7,
+            "Feature": "categorical__Type_M",
+            "Mean_Absolute_SHAP": 0.29282835125923157
+        },
+        {
+            "Rank": 8,
+            "Feature": "categorical__Type_L",
+            "Mean_Absolute_SHAP": 0.062277164310216904
+        }
+    ],
+    "global_importance_file": "D:\\PROJECTS\\PREDICTIVE MAINTANENCE\\docs\\analysis_reports\\AI4I-2020_shap_global_20270101_115628.csv",
+    "local_explanations_file": "D:\\PROJECTS\\PREDICTIVE MAINTANENCE\\docs\\analysis_reports\\AI4I-2020_shap_local_20270101_115628.csv",
+    "summary_plot_file": "D:\\PROJECTS\\PREDICTIVE MAINTANENCE\\docs\\analysis_reports\\AI4I-2020_shap_summary_20270101_115628.png"
+}
