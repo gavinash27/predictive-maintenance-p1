@@ -1,0 +1,60 @@
+{
+    "dataset": "AI4I-2020",
+    "analysis_timestamp": "20270101_114511",
+    "threshold": 0.1,
+    "evaluation_metrics": {
+        "total_records": 10000,
+        "actual_normal": 9661,
+        "actual_failure": 339,
+        "predicted_normal": 9480,
+        "predicted_failure": 520,
+        "accuracy": 0.9787,
+        "precision": 0.6211538461538462,
+        "recall": 0.9528023598820059,
+        "f1_score": 0.7520372526193247,
+        "f2_score": 0.8608742004264393,
+        "true_negatives": 9464,
+        "false_positives": 197,
+        "false_negatives": 16,
+        "true_positives": 323,
+        "pr_auc": 0.9443216913186196,
+        "roc_auc": 0.9927711667413214
+    },
+    "classification_report": {
+        "NORMAL": {
+            "precision": 0.9983122362869198,
+            "recall": 0.9796087361556775,
+            "f1-score": 0.9888720547515804,
+            "support": 9661.0
+        },
+        "FAILURE": {
+            "precision": 0.6211538461538462,
+            "recall": 0.9528023598820059,
+            "f1-score": 0.7520372526193247,
+            "support": 339.0
+        },
+        "accuracy": 0.9787,
+        "macro avg": {
+            "precision": 0.8097330412203829,
+            "recall": 0.9662055480188416,
+            "f1-score": 0.8704546536854525,
+            "support": 10000.0
+        },
+        "weighted avg": {
+            "precision": 0.9855265668614087,
+            "recall": 0.9787,
+            "f1-score": 0.9808433549592969,
+            "support": 10000.0
+        }
+    },
+    "confusion_matrix": [
+        [
+            9464,
+            197
+        ],
+        [
+            16,
+            323
+        ]
+    ]
+}

@@ -1,0 +1,9 @@
+Rank,Feature,Importance
+1,numeric__Torque [Nm],0.2469994
+2,numeric__Rotational speed [rpm],0.24688557
+3,numeric__Tool wear [min],0.1725081
+4,numeric__Air temperature [K],0.10105478
+5,categorical__Type_L,0.07502864
+6,numeric__Process temperature [K],0.07155181
+7,categorical__Type_M,0.04701594
+8,categorical__Type_H,0.03895578

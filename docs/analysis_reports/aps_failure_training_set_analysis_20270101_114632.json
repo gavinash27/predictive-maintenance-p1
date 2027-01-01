@@ -1,0 +1,60 @@
+{
+    "dataset": "aps_failure_training_set",
+    "analysis_timestamp": "20270101_114632",
+    "threshold": 0.64,
+    "evaluation_metrics": {
+        "total_records": 60000,
+        "actual_normal": 59000,
+        "actual_failure": 1000,
+        "predicted_normal": 58953,
+        "predicted_failure": 1047,
+        "accuracy": 0.9977166666666667,
+        "precision": 0.9121298949379179,
+        "recall": 0.955,
+        "f1_score": 0.9330727894479727,
+        "f2_score": 0.9461065979789974,
+        "true_negatives": 58908,
+        "false_positives": 92,
+        "false_negatives": 45,
+        "true_positives": 955,
+        "pr_auc": 0.9792336395762723,
+        "roc_auc": 0.997739440677966
+    },
+    "classification_report": {
+        "NORMAL": {
+            "precision": 0.9992366800671721,
+            "recall": 0.9984406779661017,
+            "f1-score": 0.998838520427628,
+            "support": 59000.0
+        },
+        "FAILURE": {
+            "precision": 0.9121298949379179,
+            "recall": 0.955,
+            "f1-score": 0.9330727894479727,
+            "support": 1000.0
+        },
+        "accuracy": 0.9977166666666667,
+        "macro avg": {
+            "precision": 0.9556832875025449,
+            "recall": 0.9767203389830508,
+            "f1-score": 0.9659556549378003,
+            "support": 60000.0
+        },
+        "weighted avg": {
+            "precision": 0.997784900315018,
+            "recall": 0.9977166666666667,
+            "f1-score": 0.9977424249113004,
+            "support": 60000.0
+        }
+    },
+    "confusion_matrix": [
+        [
+            58908,
+            92
+        ],
+        [
+            45,
+            955
+        ]
+    ]
+}
